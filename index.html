@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Human Rights & Security — Duterte's Reign</title>
+
+<style>
+:root{--bg:#08090b;--panel:#111318;--panel2:#17191e;--text:#f4f1ea;--muted:#a5a7aa;--red:#c83e3a;--line:#292c32;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:17px 4vw;background:rgba(8,9,11,.72);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.06)}.logo{font-size:11px;letter-spacing:.17em;font-weight:900}.navlinks{display:flex;gap:17px;font-size:10px;color:#aaa;white-space:nowrap}.navlinks a:hover{color:#fff}.progress{position:fixed;top:0;left:0;height:3px;background:var(--red);width:0;z-index:100}
+.container{width:min(var(--max),90vw);margin:auto}.hero{min-height:100vh;position:relative;display:flex;align-items:flex-end;overflow:hidden;padding:0 0 10vh}.hero-image{position:absolute;inset:0;background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Rodrigo%20Duterte%20June%202017.jpg");background-size:cover;background-position:center;filter:grayscale(.55) contrast(1.08)}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.25) 65%,rgba(0,0,0,.65)),linear-gradient(0deg,rgba(0,0,0,.9),transparent 65%)}.hero-content{position:relative;z-index:2;width:min(var(--max),90vw);margin:auto}.kicker,.eyebrow{color:var(--red);text-transform:uppercase;letter-spacing:.19em;font-size:10px;font-weight:900}.hero h1{font-size:clamp(55px,9vw,126px);line-height:.86;letter-spacing:-.07em;max-width:1000px;margin:20px 0}.hero h1 em,.resolution h2 em{font-style:normal;color:#bbb}.hero-deck{max-width:650px;color:#d2d2d0;font-size:18px}.cta{display:inline-flex;gap:15px;margin-top:20px;padding:13px 19px;border:1px solid rgba(255,255,255,.24);border-radius:999px;background:rgba(0,0,0,.28);font-size:12px}.cta:hover{background:var(--red);border-color:var(--red)}.scroll-note{position:absolute;right:4vw;bottom:25px;z-index:2;color:#888;font-size:9px;letter-spacing:.18em;writing-mode:vertical-rl}
+.cinema{padding:150px 0 135px;border-bottom:1px solid var(--line)}.cinema h2{font-size:clamp(42px,6vw,78px);line-height:.98;letter-spacing:-.055em;margin:18px 0}.cinema h2 span{color:#8e9094}.cinema-copy{max-width:700px;color:var(--muted);font-size:18px}
+.section{padding:125px 0;border-bottom:1px solid var(--line)}.dark-section{background:#0d0f12}.sectionhead{display:grid;grid-template-columns:80px 1fr;gap:28px;margin-bottom:55px}.num{font-size:12px;color:var(--red);font-weight:900;letter-spacing:.13em}.section h2{font-size:clamp(44px,6.5vw,82px);line-height:.92;letter-spacing:-.06em;margin:13px 0 20px}.lead{max-width:770px;color:var(--muted);font-size:18px}
+.full-media{height:550px;border-radius:20px;overflow:hidden;position:relative;border:1px solid var(--line);margin-bottom:20px}.full-media img{width:100%;height:100%;object-fit:cover;filter:saturate(.75);transition:transform .8s}.full-media:hover img{transform:scale(1.025)}.media-caption{position:absolute;left:0;right:0;bottom:0;padding:70px 30px 25px;background:linear-gradient(transparent,rgba(0,0,0,.9));font-size:12px}.media-caption b{display:block;font-size:25px}.media-caption span{color:#bbb}
+.fact-strip{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:20px 0 35px}.fact-strip div{padding:25px;background:var(--panel);border-right:1px solid var(--line)}.fact-strip div:last-child{border:0}.fact-strip b{display:block;font-size:36px;letter-spacing:-.05em}.fact-strip span{color:var(--muted);font-size:11px}
+.interactive-panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px;margin:35px 0}.panel-title{font-size:10px;letter-spacing:.16em;color:#777;font-weight:900;margin-bottom:17px}.toggle-row{display:flex;gap:8px;flex-wrap:wrap}.toggle{border:1px solid var(--line);background:transparent;color:#aaa;padding:10px 15px;border-radius:999px;cursor:pointer;font:inherit;font-size:12px}.toggle.active,.toggle:hover{background:var(--red);border-color:var(--red);color:#fff}.tab-content{display:none;color:#c0c1c3;max-width:850px;margin-top:22px}.tab-content.active{display:block}
+.timeline{position:relative;margin:45px 0 0}.timeline:before{content:"";position:absolute;left:7px;top:5px;bottom:0;width:1px;background:var(--line)}.event{position:relative;padding:0 0 38px 35px}.dot{position:absolute;left:1px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--red);box-shadow:0 0 0 5px rgba(200,62,58,.12)}.event strong{font-size:18px}.event p{color:var(--muted);max-width:760px;margin:4px 0}
+.case-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:20px}.case-photo{height:600px;position:relative;border-radius:18px;overflow:hidden}.case-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(.25)}.case-photo span{position:absolute;bottom:15px;left:18px;font-size:10px;color:#ddd;background:rgba(0,0,0,.55);padding:7px 10px;border-radius:4px}.case-copy{padding:35px;background:var(--panel);border:1px solid var(--line);border-radius:18px;display:flex;flex-direction:column;justify-content:center}.case-number{font-size:110px;line-height:.8;letter-spacing:-.08em}.case-label{color:var(--red);font-weight:900;font-size:10px;letter-spacing:.2em}.case-copy p{color:var(--muted)}blockquote{font-size:30px;line-height:1.1;border-left:3px solid var(--red);padding-left:18px;margin:25px 0}.small{font-size:12px}
+.split-media{display:grid;grid-template-columns:1fr 1fr;gap:20px}.media-tile{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--panel)}.image-wrap{height:470px;overflow:hidden}.image-wrap img{width:100%;height:100%;object-fit:cover;filter:grayscale(.45)}.tile-copy{padding:24px}.tile-copy h3{font-size:36px;margin:8px 0}.tile-copy p{color:var(--muted)}.press-timeline{display:flex;flex-direction:column;gap:12px}.press-step{padding:25px;background:var(--panel);border:1px solid var(--line);border-radius:15px;transition:.3s}.press-step:hover{transform:translateX(7px);border-color:#4c4e54}.press-step span{color:var(--red);font-weight:900;font-size:11px}.press-step b{display:block;font-size:21px;margin-top:5px}.press-step p{color:var(--muted);margin:5px 0}.quote-large{font-size:clamp(30px,4.4vw,55px);line-height:1.05;letter-spacing:-.04em;margin:70px auto 0;max-width:900px;text-align:center}
+.law-card{border:1px solid #35383e;border-radius:18px;background:#0a0b0d;overflow:hidden}.law-top{padding:18px 24px;border-bottom:1px solid #35383e;display:flex;justify-content:space-between;color:#aaa;font-size:11px;letter-spacing:.14em}.law-top b{color:var(--red)}.law-body{display:grid;grid-template-columns:repeat(4,1fr)}.law-item{padding:27px;border-right:1px solid #35383e}.law-item:last-child{border:0}.law-item span{color:var(--red);font-size:11px;font-weight:900}.law-item h3{font-size:23px;margin:12px 0 5px}.law-item p{color:var(--muted);font-size:13px}.balance{display:grid;grid-template-columns:1fr 70px 1fr;align-items:center;gap:20px;margin-top:28px}.balance>div:first-child,.balance>div:last-child{padding:28px;background:var(--panel);border:1px solid var(--line);border-radius:16px}.balance h3{font-size:25px;margin:10px 0}.balance p{color:var(--muted);margin:0}.balance-line{text-align:center;color:var(--red);font-weight:900}
+.people-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.person{background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:16px}.portrait{height:220px;border-radius:12px;display:grid;place-items:center;font-size:55px;font-weight:900;letter-spacing:-.07em;background:radial-gradient(circle at 30% 25%,#3a3c41,#17191d 55%,#0c0d0f)}.person span{display:block;color:var(--red);font-size:10px;font-weight:900;letter-spacing:.15em;margin-top:18px}.person h3{font-size:23px;margin:5px 0}.person p{color:var(--muted);font-size:13px}.warning-box{margin-top:20px;padding:24px;border:1px solid #4c2d2b;background:#171011;border-radius:16px}.warning-box b{color:var(--red);font-size:11px;letter-spacing:.16em}.warning-box p{color:#c2b8b8;margin:8px 0 0}
+.justice-timeline{display:grid;grid-template-columns:repeat(3,1fr);position:relative;margin:50px 0}.justice-timeline:before{content:"";position:absolute;left:10%;right:10%;top:18px;height:1px;background:var(--line)}.justice-timeline>div{position:relative;text-align:center;padding:0 18px}.justice-timeline>div:before{content:"";display:block;width:12px;height:12px;border-radius:50%;background:var(--red);margin:12px auto 22px;box-shadow:0 0 0 7px rgba(200,62,58,.12)}.justice-timeline b{color:var(--red);font-size:12px}.justice-timeline h3{font-size:22px}.justice-timeline p{color:var(--muted);font-size:13px}.justice-question{text-align:center;font-size:clamp(30px,4vw,52px);line-height:1.05;letter-spacing:-.045em;max-width:850px;margin:75px auto 0}
+.current{background:#101216}.current-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.current-card{padding:28px;background:#17191e;border:1px solid var(--line);border-radius:16px}.current-card span{color:var(--red);font-weight:900;font-size:12px}.current-card h3{font-size:25px;margin:8px 0}.current-card p{color:var(--muted);font-size:13px}
+.resolution{padding:150px 0;text-align:center;background:radial-gradient(circle at 50% 0%,rgba(200,62,58,.13),transparent 50%),#08090b}.resolution h2{font-size:clamp(48px,7vw,94px);line-height:.9;letter-spacing:-.065em;margin:20px auto 30px;max-width:1050px}.resolution>div>p{max-width:780px;margin:auto;color:#aaa;font-size:17px}.final-line{margin:65px auto 0;padding-top:30px;border-top:1px solid var(--line);max-width:850px;font-size:20px;color:#b4b4b4}.final-line b{color:#fff}
+.source-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}.source-grid a{padding:18px 5px;border-bottom:1px solid var(--line);color:#bbb;font-size:13px}.source-grid a:hover{color:#fff}.source-grid span{float:right;color:var(--red)}.source-note{color:#666;font-size:10px;margin-top:20px}footer{padding:45px 0;color:#666;font-size:11px;border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.navlinks{display:none}.sectionhead{grid-template-columns:1fr;gap:10px}.fact-strip,.case-grid,.split-media,.law-body,.balance,.people-grid,.current-grid,.justice-timeline{grid-template-columns:1fr}.law-item{border-right:0;border-bottom:1px solid #35383e}.balance-line{padding:5px}.justice-timeline:before{display:none}.justice-timeline>div{text-align:left;padding:0 0 25px}.justice-timeline>div:before{margin:8px 0 12px}.full-media{height:430px}.case-photo{height:430px}.image-wrap{height:360px}.source-grid{grid-template-columns:1fr}}
+</style>
+
+</head>
+
+<body>
+<div class="progress" id="progress"></div>
+
+<nav class="nav">
+  <div class="logo">HUMAN RIGHTS / SECURITY</div>
+  <div class="navlinks">
+    <a href="#drugwar">01 Drug War</a>
+    <a href="#kian">02 Kian</a>
+    <a href="#press">03 Press</a>
+    <a href="#terror">04 Anti-Terror</a>
+    <a href="#defenders">05 Defenders</a>
+    <a href="#pemberton">06 Justice</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-image"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <div class="kicker">Human Rights &amp; Security</div>
+    <h1>Duterte’s Reign:<br><em>For Better or For Worse?</em></h1>
+    <p class="hero-deck">A closer look at the pursuit of security, the exercise of state power, and the human rights questions that followed.</p>
+    <a class="cta" href="#opening">Begin the story <span>↓</span></a>
+  </div>
+  <div class="scroll-note">SCROLL TO EXPLORE</div>
+</header>
+
+<main id="opening">
+
+<section class="cinema">
+  <div class="container reveal">
+    <div class="eyebrow">THE CENTRAL QUESTION</div>
+    <h2>Can a government protect its people<br><span>without compromising their rights?</span></h2>
+    <p class="cinema-copy">Rodrigo Duterte’s presidency was marked by strong policies on crime, illegal drugs, and national security. At the same time, questions emerged about whether these efforts compromised fundamental human rights.</p>
+  </div>
+</section>
+
+<section class="section" id="drugwar">
+<div class="container reveal">
+  <div class="sectionhead">
+    <div class="num">01</div>
+    <div><div class="eyebrow">EXTRAJUDICIAL KILLINGS</div><h2>The War on Drugs</h2><p class="lead">One of the defining policies of Duterte’s presidency became one of the most controversial. The campaign was presented as a response to illegal drugs and crime, but the deaths associated with it raised profound questions about law, accountability, and the value of human life.</p></div>
+  </div>
+
+  <div class="full-media">
+    <img src="https://www.reutersconnect.com/item/relatives-of-war-on-drugs-victims-commemorate-the-10th-anniversary/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlk0TUE4RllBUw" alt="Relatives of victims of Duterte's war on drugs commemorate the campaign">
+    <div class="media-caption"><b>Ten years later, families still seek answers.</b><span>Relatives of victims commemorate the 10th anniversary of the anti-drug campaign in Quezon City, July 1, 2026. Reuters / Noel Celis.</span></div>
+  </div>
+
+  <div class="fact-strip">
+    <div><b>6,248</b><span>deaths officially acknowledged by the Philippine government</span></div>
+    <div><b>12,000–30,000</b><span>ICC estimate cited by Reuters for July 2016–March 2019</span></div>
+    <div><b>2026</b><span>an independent Philippine truth panel was launched</span></div>
+  </div>
+
+  <div class="interactive-panel">
+    <div class="panel-title">THE QUESTION BEHIND THE NUMBER</div>
+    <div class="toggle-row">
+      <button class="toggle active" data-target="drug-fact">What happened?</button>
+      <button class="toggle" data-target="drug-rights">Why does it matter?</button>
+      <button class="toggle" data-target="drug-balance">The other side</button>
+    </div>
+    <div id="drug-fact" class="tab-content active">The campaign began in 2016 and relied heavily on police anti-drug operations. Official records acknowledge thousands of deaths. Human-rights organizations and investigators have alleged that some killings were unlawful and that accountability was insufficient.</div>
+    <div id="drug-rights" class="tab-content">The issue goes beyond statistics. When the state uses coercive force, it must remain within the law. The right to life, due process, and meaningful investigation do not disappear during a campaign against crime.</div>
+    <div id="drug-balance" class="tab-content">The government has defended the campaign as a response to illegal drugs and has disputed allegations of systematic extrajudicial killings. A persuasive analysis should distinguish official claims, documented findings, and allegations rather than treating them as interchangeable.</div>
+  </div>
+
+  <div class="timeline">
+    <div class="event"><span class="dot"></span><strong>2016 — Campaign begins</strong><p>Duterte takes office and launches the nationwide “War on Drugs.”</p></div>
+    <div class="event"><span class="dot"></span><strong>2017 — Kian Delos Santos</strong><p>The death of a 17-year-old becomes a major public test of police accountability.</p></div>
+    <div class="event"><span class="dot"></span><strong>2021 — ICC investigation</strong><p>The International Criminal Court’s investigation into alleged crimes against humanity becomes a major international development.</p></div>
+    <div class="event"><span class="dot"></span><strong>2026 — Truth panel</strong><p>The Philippine government launches an independent commission to document alleged killings and prepare evidence-based recommendations.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="section dark-section" id="kian">
+<div class="container reveal">
+  <div class="sectionhead">
+    <div class="num">02</div>
+    <div><div class="eyebrow">CASE STUDY</div><h2>Kian Delos Santos</h2><p class="lead">The case became a symbol of the question at the heart of the drug war: what happens when those entrusted with enforcing the law are themselves accused of violating it?</p></div>
+  </div>
+  <div class="case-grid">
+    <div class="case-photo">
+      <img src="https://images.hindustantimes.com/rf/image_size_960x540/HT/p2/2017/08/26/Pictures/mourners-santos-student-during-operations-funeral-caloocan_57b1b4ea-8a16-11e7-b7bc-fa1568cb40f1.jpg" alt="Mourners at the funeral of Kian Delos Santos">
+      <span>Funeral coverage · Hindustan Times</span>
+    </div>
+    <div class="case-copy">
+      <div class="case-number">17</div><div class="case-label">YEARS OLD</div>
+      <p>The case drew national attention after CCTV footage and forensic findings challenged the initial police account. Three police officers were later convicted in connection with Kian’s death.</p>
+      <blockquote>“Justice for Kian”</blockquote>
+      <p class="small">The funeral became a visible expression of grief and a demand for accountability.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="section" id="press">
+<div class="container reveal">
+  <div class="sectionhead">
+    <div class="num">03</div>
+    <div><div class="eyebrow">FREEDOM OF THE PRESS</div><h2>Who gets to speak?</h2><p class="lead">A democracy depends on a press that can investigate, criticize, and inform. The shutdown of ABS-CBN and pressure faced by journalists became central to the debate over whether political power was narrowing the space for independent reporting.</p></div>
+  </div>
+
+  <div class="split-media">
+    <div class="media-tile large">
+      <div class="image-wrap"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Ressa%20(2018).jpg" alt="Maria Ressa"></div>
+      <div class="tile-copy"><span class="eyebrow">JOURNALISM</span><h3>Maria Ressa</h3><p>A prominent figure in the struggle over press freedom and accountability.</p></div>
+    </div>
+    <div class="press-timeline">
+      <div class="press-step"><span>01</span><b>Franchise expires</b><p>ABS-CBN’s franchise expired in May 2020 while renewal remained unresolved.</p></div>
+      <div class="press-step"><span>02</span><b>Network goes off air</b><p>The shutdown became a major flashpoint in the debate over media freedom.</p></div>
+      <div class="press-step"><span>03</span><b>Public consequences</b><p>Thousands of employees were affected and questions about press freedom intensified.</p></div>
+    </div>
+  </div>
+
+  <div class="quote-large">“Without a free press, citizens lose one of democracy’s most important checks on power.”</div>
+</div>
+</section>
+
+<section class="section dark-section" id="terror">
+<div class="container reveal">
+  <div class="sectionhead">
+    <div class="num">04</div>
+    <div><div class="eyebrow">CIVIL LIBERTIES</div><h2>The Anti-Terrorism Act</h2><p class="lead">The government argued that stronger powers were necessary to combat terrorism. Critics warned that broad definitions and expanded enforcement powers could threaten due process and freedom of expression.</p></div>
+  </div>
+
+  <div class="law-card">
+    <div class="law-top"><span>REPUBLIC ACT NO. 11479</span><b>2020</b></div>
+    <div class="law-body">
+      <div class="law-item"><span>01</span><h3>Security</h3><p>Stronger legal tools were presented as necessary to address terrorism.</p></div>
+      <div class="law-item"><span>02</span><h3>Definition</h3><p>The broader definition of terrorism became a major source of concern.</p></div>
+      <div class="law-item"><span>03</span><h3>Due process</h3><p>Arrest and detention provisions raised questions about safeguards for individual rights.</p></div>
+      <div class="law-item"><span>04</span><h3>Dissent</h3><p>Critics feared that political speech and activism could be chilled by expansive state powers.</p></div>
+    </div>
+  </div>
+
+  <div class="balance">
+    <div><span class="eyebrow">THE GOVERNMENT’S ARGUMENT</span><h3>National security requires effective tools.</h3><p>Governments have a responsibility to prevent terrorism and protect communities.</p></div>
+    <div class="balance-line">VS</div>
+    <div><span class="eyebrow">THE HUMAN-RIGHTS CONCERN</span><h3>Power needs boundaries.</h3><p>Security laws must still protect due process, expression, and citizens from arbitrary state action.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="section" id="defenders">
+<div class="container reveal">
+  <div class="sectionhead">
+    <div class="num">05</div>
+    <div><div class="eyebrow">HUMAN-RIGHTS DEFENDERS</div><h2>When dissent becomes dangerous.</h2><p class="lead">Human-rights defenders document abuses, represent vulnerable communities, and demand accountability. Their safety is therefore inseparable from the health of democratic institutions.</p></div>
+  </div>
+
+  <div class="people-grid">
+    <article class="person"><div class="portrait portrait-a">ZA</div><div><span>2020</span><h3>Zara Alvarez</h3><p>A human-rights leader associated with Karapatan who was killed in August 2020.</p></div></article>
+    <article class="person"><div class="portrait portrait-b">RE</div><div><span>2020</span><h3>Randall Echanis</h3><p>A human-rights defender and activist who was killed weeks before Alvarez.</p></div></article>
+    <article class="person"><div class="portrait portrait-c">RM</div><div><span>2019</span><h3>Randy Malayao</h3><p>His killing contributed to concerns about the dangers faced by activists and critics.</p></div></article>
+  </div>
+  <div class="warning-box"><b>RED-TAGGING</b><p>The labeling of activists as terrorists or communist supporters became a recurring concern because such accusations can increase vulnerability to harassment and violence.</p></div>
+</div>
+</section>
+
+<section class="section dark-section" id="pemberton">
+<div class="container reveal">
+  <div class="sectionhead">
+    <div class="num">06</div>
+    <div><div class="eyebrow">JUSTICE &amp; CLEMENCY</div><h2>The Pemberton Pardon</h2><p class="lead">The killing of Jennifer Laude and the later pardon of Joseph Scott Pemberton became another test of justice, presidential power, and accountability.</p></div>
+  </div>
+
+  <div class="justice-timeline">
+    <div><b>2014</b><h3>Jennifer Laude killed</h3><p>Laude was killed in Olongapo City.</p></div>
+    <div><b>2015</b><h3>Conviction</h3><p>Pemberton was convicted of murder.</p></div>
+    <div><b>2020</b><h3>Absolute pardon</h3><p>President Duterte granted Pemberton an absolute pardon after approximately five years in prison.</p></div>
+  </div>
+  <div class="justice-question">What does justice mean when executive power can change the outcome?</div>
+</div>
+</section>
+
+<section class="section current">
+<div class="container reveal">
+  <div class="sectionhead">
+    <div class="num">07</div>
+    <div><div class="eyebrow">THE STORY CONTINUES</div><h2>The debate did not end in 2022.</h2><p class="lead">The questions raised by these events continue to develop through investigations, legal proceedings, and demands from victims’ families for accountability.</p></div>
+  </div>
+  <div class="current-grid">
+    <div class="current-card"><span>2025</span><h3>Duterte arrested</h3><p>He was arrested on an ICC warrant connected to the drug-war investigation and taken to The Hague.</p></div>
+    <div class="current-card"><span>2026</span><h3>ICC proceedings</h3><p>Proceedings continued over allegations involving crimes against humanity. Duterte denies the accusations.</p></div>
+    <div class="current-card"><span>2026</span><h3>Truth panel</h3><p>The Philippine government launched an independent commission to document alleged drug-war killings and develop evidence-based recommendations.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="resolution">
+  <div class="container reveal">
+    <div class="eyebrow">THE RESOLUTION</div>
+    <h2>Security protects a nation.<br><em>Human rights protect its people.</em></h2>
+    <p>There should be no violations of human rights and no violence involved in running the country. A democratic government must protect its citizens while remaining accountable to the law. Security and human rights should not be treated as opposing goals; meaningful security is strongest when it is built on justice, due process, and respect for human dignity.</p>
+    <div class="final-line">The question is not whether a country needs security.<br><b>The question is what it is willing to sacrifice to achieve it.</b></div>
+  </div>
+</section>
+
+<section class="section references">
+<div class="container reveal">
+  <div class="sectionhead"><div class="num">08</div><div><div class="eyebrow">REFERENCES</div><h2>Sources &amp; further reading</h2></div></div>
+  <div class="source-grid">
+    <a href="https://www.icc-cpi.int/" target="_blank">International Criminal Court <span>↗</span></a>
+    <a href="https://www.hrw.org/asia/philippines" target="_blank">Human Rights Watch — Philippines <span>↗</span></a>
+    <a href="https://www.amnesty.org/en/location/asia-and-the-pacific/south-east-asia-and-the-pacific/philippines/" target="_blank">Amnesty International — Philippines <span>↗</span></a>
+    <a href="https://cpj.org/asia/philippines/" target="_blank">Committee to Protect Journalists — Philippines <span>↗</span></a>
+    <a href="https://www.officialgazette.gov.ph/2020/07/03/republic-act-no-11479/" target="_blank">Republic Act No. 11479 <span>↗</span></a>
+    <a href="https://www.reuters.com/" target="_blank">Reuters — current reporting <span>↗</span></a>
+  </div>
+  <p class="source-note">Current-event facts in the “Story Continues” section are separate from the original essay-era discussion and should be treated as an update. Image licenses/attributions should be retained when publishing publicly.</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container">Human Rights &amp; Security · Duterte’s Reign: For Better or For Worse?</div>
+</footer>
+
+<script>
+const progress=document.getElementById('progress');
+window.addEventListener('scroll',()=>{
+  const h=document.documentElement.scrollHeight-window.innerHeight;
+  progress.style.width=(Math.max(0,Math.min(100,window.scrollY/h*100)))+'%';
+});
+
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+document.querySelectorAll('.toggle').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const panel=btn.closest('.interactive-panel');
+    panel.querySelectorAll('.toggle').forEach(x=>x.classList.remove('active'));
+    panel.querySelectorAll('.tab-content').forEach(x=>x.classList.remove('active'));
+    btn.classList.add('active');
+    panel.querySelector('#'+btn.dataset.target).classList.add('active');
+  });
+});
+</script>
+</body>
+</body>
+</html>
